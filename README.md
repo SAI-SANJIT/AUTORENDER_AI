@@ -1,4 +1,4 @@
-# 🚗 AutoRender AI
+# 🚗 AutoRender AI ( Generative AI project )
 ### Transform Vehicle Sketches into Photorealistic Images Using Artificial Intelligence
 
 AutoRender AI is an AI-powered vehicle rendering application that transforms simple vehicle sketches into realistic, high-quality vehicle images using Deep Learning and image processing techniques.
